@@ -3,6 +3,84 @@
     <channel>
         <title>Faber</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Mon, 30 Nov 2026 21:05:50 -0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.1.0</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Faber Code
+- A built-in agent harness. Faber Code chats have memory, a spend cap, monthly usage budgets and cost estimates.
+- Providers list their own models with limits, prices and thinking support. Faber Code can use stdio MCP servers and has web fetch and web search.
+- Faber Code sessions show in Agent History, and Continue in Chat resumes one.
+- A model with no known price shows as cost unknown, never free.
+
+## Browser
+- Page tabs with pinning, a vertical tab list, tab search and favicons for sleeping pages.
+- A start page and new tab page with favorites, frequently visited and recently closed, plus a favorites bar.
+- Address bar suggestions and a search engine picker.
+- History and Bookmarks menus, downloads, mute, stop and a find match count.
+- A developer panel with console and network under the page.
+- Import from other browsers (Arc, Firefox, Safari and more), with a setup card on first run.
+- Agents can drive their own pages from the command line and MCP.
+
+## Chat
+- Pin a goal, reorder the queue, review and reject single hunks, and take back a turn without touching files edited since.
+- Fork a chat from any settled turn into a new tab.
+- A turn's file changes roll up into one expandable card with inline diffs. A pull request card appears when a turn opens one.
+- The context ring opens a breakdown of what fills the window and where it compacts, on the Mac and the phone.
+- A failed turn says what is wrong, with Sign in and Retry.
+- Subagents open in a sheet over the chat. HTML previews run in an inert web view.
+- Approvals from dispatch workers pin above the composer, and cards line up at one width.
+- Always allow answers every waiting request for that capability.
+- Streaming is lighter. A growing reply is edited in place instead of redrawn word by word.
+- A chat you cannot see stops drawing the stream, which saves CPU. The whole reply is there when you come back.
+
+## CLI agents and Control
+- A composer under CLI agents, a Chat and Terminal switch in the column head, and Next That Needs You.
+- Permission profiles, Doctor and an install manager for CLI agents in Settings.
+- Faber skills for every CLI agent, `faber install-cli`, and the Faber MCP server registered with more agents.
+- Agents keep running when you quit or update Faber, because chats now live in the background daemon.
+- Faber Control approvals reach a phone that is allowed to control.
+
+## Worktrees and workspaces
+- Create worktrees in the background with suggested names, pasted links and search. The base branch picker is searchable.
+- Pick several worktrees in the sidebar and act on them together.
+- Adopt worktrees made outside Faber, reorder or merge workspaces by dragging, and split a folder out of a merged one.
+- Right-click menus across the sidebar, source control, pull requests, diffs, the graph, plugins and more.
+
+## Terminal and keyboard
+- Programs that ask for the clipboard's image get it.
+- A flood of terminal output is read in fewer, bigger pieces, so a runaway command costs less.
+- Use Selection for Find in pages, chats and terminals.
+- Select and arrange panes into presets. The keyboard controller reaches every page and control.
+
+## iPhone companion
+This Mac works with every iPhone app version.
+- A phone on an older app keeps working with this Mac. It skips what it cannot read, shows a quiet update note in Settings, and the link stays up.
+- The phone says why a turn failed.
+- Cost on the phone matches the Mac, and says when part of it had no known price.
+- Reorder workspaces and quick commands from the phone, create worktrees with suggested names, and open schedules with run now, pause and resume.
+- Scroll terminal history and full-screen programs.
+
+## Updates and power
+- In-app updates: a pill in the window header and an update sheet. Faber checks hourly, and Later keeps the offer.
+- Prevent sleep gets a coffee cup, and the time the Mac stays awake after the last agent stops is yours to set.
+- Idle wakeups are down: background timers rest when nobody looks, animations share one clock, and Fab rests after 3 seconds.
+- This update changes the terminal daemon. Shells already running stay on the old one until you choose Restart Terminals to Apply Update.
+
+## Polish
+- Settings has a Back button, Esc leaves it, and search opens the top match.
+- The Overview, Agent History, Apps, Plugins and Mods shortcuts are gone. The sidebar shows working and waiting agent counts instead.
+- Layouts hold up at larger text sizes and narrow windows. Option strips turn into a menu when labels would not fit.
+- Empty states, notification settings, error messages and short ages can all be translated.
+- Sync with iCloud starts off in profiles and custom Faber folders.
+- First run says plainly what anonymous usage sharing sends and where to turn it off.
+]]></description>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.1.0/Faber-1.1.0.zip" length="77783751" type="application/octet-stream" sparkle:edSignature="LPut/bc8g7WbVfmLojc5hElrj+euMzxefbNtYIdiDvaiE+r1qH3XQb835gaat0qrzhEqw5Let/JHMB1NNLkFAg=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Mon, 23 Nov 2026 02:26:36 -0800</pubDate>
             <sparkle:version>1</sparkle:version>

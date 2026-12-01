@@ -1,6 +1,6 @@
 # Faber privacy policy
 
-Effective: November 19, 2026
+Effective: December 1, 2026
 Developer: Yashwanth Reddy Katipally
 Contact: yashwanthreddykatipally@gmail.com
 
@@ -13,7 +13,7 @@ Faber keeps no personal information. It collects anonymous app analytics only, t
 - No account, no advertising and no tracking across other companies' apps or websites.
 - Usage analytics: opt-in on iPhone (off until you say yes) and on by default on the Mac, where you can turn them off in Settings, Privacy & Sync. If you say yes (iPhone) or leave them on (Mac), the app sends counts and fixed labels about which features you use to the developer's own server. Never your chats, code, files or terminals.
 - We cannot see your chats, code, files or terminals. They never go to our server.
-- Update checks on the Mac contact GitHub. Crash reports are sent only when you press Send.
+- Update checks on the Mac contact GitHub. The iPhone app checks the App Store for a newer version by asking Apple's iTunes lookup service for this app's listing and your two-letter storefront region. This request goes to Apple, not to the developer. Crash reports are sent only when you press Send.
 - Chats, terminals and approvals between your iPhone and your Mac are end-to-end encrypted.
 - Alerts are a short summary of what the agent needs, delivered by Apple through your own private iCloud.
 

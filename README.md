@@ -22,7 +22,7 @@ Each task gets its own git worktree, with review, browser and phone control in t
 &nbsp;
 [![Read the docs](https://img.shields.io/badge/Read-the%20docs-2f6fed?style=for-the-badge&logo=readthedocs&logoColor=white)](https://katipally.github.io/faber-ADE/)
 &nbsp;
-[![iPhone app](https://img.shields.io/badge/iPhone-App%20Store%20soon-0b0b0c?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6832401836)
+[![iPhone app](https://img.shields.io/badge/iPhone-App%20Store-0b0b0c?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6832401836)
 &nbsp;
 [![Browse mods](https://img.shields.io/badge/Browse-mods-2f6fed?style=for-the-badge&logo=github&logoColor=white)](mods/README.md)
 
@@ -76,7 +76,7 @@ The first launch walks you through your agents, status hooks and optional iPhone
 
 **Faber Companion** is the remote for your Mac's Faber: chat, approvals, diffs, terminal, files, a widget and Shortcuts. Connections are end-to-end encrypted. Needs iOS 27 or later and an iCloud account.
 
-[![Coming soon to the App Store](https://img.shields.io/badge/App%20Store-coming%20soon-0b0b0c?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6832401836)
+[![Download on the App Store](https://img.shields.io/badge/Download%20on%20the-App%20Store-0b0b0c?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/app/id6832401836)
 
 <p align="center">
   <img src="docs/assets/screens/hero-phone-1.png" alt="Faber Companion on iPhone" width="260" />

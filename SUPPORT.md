@@ -8,9 +8,11 @@ Need help with Faber Companion (iPhone) or Faber for Mac?
 
 ## Pairing your iPhone
 
-1. On your Mac, open Faber, then Settings, Companion, Pair new iPhone.
+1. On your Mac, open Faber, then Settings, Devices, Pair New iPhone.
 2. On your iPhone, open Faber Companion and tap Pair with code. Scan the QR code or type the code.
 3. No Mac handy? Tap Try the demo to explore the app with sample data.
+
+Away from home Wi-Fi? In Faber Companion, open Settings, Connection and tap Set Up Tailscale for a step by step guide.
 
 ## Alerts not arriving
 

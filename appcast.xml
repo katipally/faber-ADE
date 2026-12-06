@@ -3,6 +3,26 @@
     <channel>
         <title>Faber</title>
         <item>
+            <title>1.2.1</title>
+            <pubDate>Sat, 05 Dec 2026 23:45:13 -0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.2.1</sparkle:fullReleaseNotesLink>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Update alerts you won't miss
+- If Faber is in the background or has no window open when an update arrives, you get a macOS notification. Clicking it opens the update.
+- If you choose Later, Faber reminds you again when you come back, at most once a day. Skip This Version is respected.
+
+## Better everywhere
+- Update checks that fail are now logged instead of failing silently.
+]]></description>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.2.1/Faber-1.2.1.zip" length="78728168" type="application/octet-stream" sparkle:edSignature="0vUPbqZ2wiht0ix+QO27SA0HZbTKXg7yxhFimkhKXnhMpOx1XTYS9/GYGyTet62a3LeUu8w3xMYZUz+j8JwdBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.2.1/Faber4-3.delta" sparkle:deltaFrom="3" length="6177982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zoIEePg5Ne5QeI/rqz6+Jrf1Bpfh0ydjDGpr2qV2GXH9oTJwrP3vRkQCh4omEW5NM8ZGUVVXq6dnZedvoUGHCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Sat, 05 Dec 2026 21:19:37 -0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.2.0</sparkle:fullReleaseNotesLink>
@@ -33,7 +53,7 @@
 - Lighter on battery, on the Mac and the phone.
 - Works with older and newer Macs and iPhone apps.
 ]]></description>
-            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.2.0/Faber-1.2.0.zip" length="78711077" type="application/octet-stream" sparkle:edSignature="jUNOV1U6cBaVNkBm6M+7AX2fwz/5JK/6xR6fLon2HtjZV9+SsZTr5oYyXqXb9bM/jETJ+RRbDGL1Y1ttFQFSDQ=="/>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.2.1/Faber-1.2.0.zip" length="78711077" type="application/octet-stream" sparkle:edSignature="jUNOV1U6cBaVNkBm6M+7AX2fwz/5JK/6xR6fLon2HtjZV9+SsZTr5oYyXqXb9bM/jETJ+RRbDGL1Y1ttFQFSDQ=="/>
         </item>
         <item>
             <title>1.1.0</title>
@@ -112,15 +132,6 @@ This Mac works with every iPhone app version.
 - First run says plainly what anonymous usage sharing sends and where to turn it off.
 ]]></description>
             <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.1.0/Faber-1.1.0.zip" length="77783751" type="application/octet-stream" sparkle:edSignature="LPut/bc8g7WbVfmLojc5hElrj+euMzxefbNtYIdiDvaiE+r1qH3XQb835gaat0qrzhEqw5Let/JHMB1NNLkFAg=="/>
-        </item>
-        <item>
-            <title>1.0.0</title>
-            <pubDate>Mon, 23 Nov 2026 02:26:36 -0800</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.0.0/Faber-1.0.0.zip" length="64861249" type="application/octet-stream" sparkle:edSignature="kd/pYI7pG4CxNhlpnTFeWi2vKkDDZL7Tznibk/6gUVipSB6RZ+Dsocw1HJLbPMEE3W1yHyEnXZJjcJEKL2D2BQ=="/>
         </item>
     </channel>
 </rss>

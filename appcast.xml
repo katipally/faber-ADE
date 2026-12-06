@@ -3,6 +3,39 @@
     <channel>
         <title>Faber</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Sat, 05 Dec 2026 21:19:37 -0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.2.0</sparkle:fullReleaseNotesLink>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Schedules and sharing
+- Create, edit and delete schedules from your phone, with run now, pause and resume.
+- Share any file from your phone or your Mac through the share sheet (AirDrop, Messages, Files).
+
+## More control
+- Watch your Mac's browser pages from the phone and take one over.
+- Pick from the full slash command list for every agent, on the phone and above the terminal composer.
+- Terminal keys on the phone fit any size, and paste works.
+- Hide the keyboard from any message box.
+
+## Easier connecting
+- Pairing is clearer, and a Tailscale guide walks you through connecting from anywhere.
+- Your Mac shows your phone's name and device type.
+- The phone lists Macs as Connected and Available.
+
+## Better everywhere
+- Quick Commands live in the workspace menu on the phone.
+- Native toggles on the phone.
+- Settings on the Mac has icons and clear sections.
+- Fit to View and Restore Previous Layout for your panes on the Mac.
+- Lighter on battery, on the Mac and the phone.
+- Works with older and newer Macs and iPhone apps.
+]]></description>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.2.0/Faber-1.2.0.zip" length="78711077" type="application/octet-stream" sparkle:edSignature="jUNOV1U6cBaVNkBm6M+7AX2fwz/5JK/6xR6fLon2HtjZV9+SsZTr5oYyXqXb9bM/jETJ+RRbDGL1Y1ttFQFSDQ=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Mon, 30 Nov 2026 21:05:50 -0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.1.0</sparkle:fullReleaseNotesLink>

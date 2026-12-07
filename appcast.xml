@@ -3,6 +3,47 @@
     <channel>
         <title>Faber</title>
         <item>
+            <title>1.3.2</title>
+            <pubDate>Mon, 07 Dec 2026 15:30:34 -0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.3.2</sparkle:fullReleaseNotesLink>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Browser
+- The start page looks like a search page.
+- Faber's own pages follow light and dark.
+- Error and waiting pages are restyled.
+- History, bookmarks and downloads show their full lists.
+
+## Tabs and columns
+- A tab opened from another tab opens right beside it, newest nearest.
+- At most 3 columns share the window. After that the strip scrolls.
+- The first tab opens with room for new columns on both sides.
+- Full area animates in and out.
+
+## Look
+- Fields, segmented controls, buttons and top-bar chips use the glass look everywhere.
+- App icons sit on the sidebar.
+- Icons are clearer and have better contrast.
+- The overlap badge and the main worktree icon are distinct.
+
+## Sidebars and panels
+- Revealing a sidebar on hover no longer moves the layout.
+- Sidebars have a minimum width.
+- Panels grow with their content and scroll.
+- The Stop button is gone from pane headers.
+
+## Fixes
+- Text fields and text areas use the system field look.
+- Opening a tab from another tab lands in the right slot.
+]]></description>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.2/Faber-1.3.2.zip" length="81170143" type="application/octet-stream" sparkle:edSignature="nFfLVIcXGwca8MmQQIW6HzqxFV4j3CUk3j60npdBznBKiIPgy+O7bGI1AnUil/u2gRtjEW+Hs0zMVqXAYm7ACA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.2/Faber7-6.delta" sparkle:deltaFrom="6" length="10559198" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yH3pt44XYF97RKDJMWE4TP8lYFl+Ncd1pK37rou/cl2/TIV3HzwYLenkWkAK9wPRtGl72rKdGE+kMCZdvhLFAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.3.1</title>
             <pubDate>Mon, 07 Dec 2026 12:10:07 -0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.3.1</sparkle:fullReleaseNotesLink>
@@ -109,23 +150,6 @@
 - Pages restored after a relaunch keep their cookies, including after a forced quit.
 ]]></description>
             <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.0/Faber-1.3.0.zip" length="80813781" type="application/octet-stream" sparkle:edSignature="M7LkF+uHjV5hCy53wxEgktT+RgBUYCeOoLKV6ZbzXFDYqUiGqInotDebpu+ux14Ze0ZL0o6vkB7bZAamI3vXAQ=="/>
-        </item>
-        <item>
-            <title>1.2.1</title>
-            <pubDate>Sat, 05 Dec 2026 23:45:13 -0800</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.2.1</sparkle:fullReleaseNotesLink>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Update alerts you won't miss
-- If Faber is in the background or has no window open when an update arrives, you get a macOS notification. Clicking it opens the update.
-- If you choose Later, Faber reminds you again when you come back, at most once a day. Skip This Version is respected.
-
-## Better everywhere
-- Update checks that fail are now logged instead of failing silently.
-]]></description>
-            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.2.1/Faber-1.2.1.zip" length="78728168" type="application/octet-stream" sparkle:edSignature="0vUPbqZ2wiht0ix+QO27SA0HZbTKXg7yxhFimkhKXnhMpOx1XTYS9/GYGyTet62a3LeUu8w3xMYZUz+j8JwdBg=="/>
         </item>
     </channel>
 </rss>

@@ -3,6 +3,35 @@
     <channel>
         <title>Faber</title>
         <item>
+            <title>1.3.1</title>
+            <pubDate>Mon, 07 Dec 2026 12:10:07 -0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.3.1</sparkle:fullReleaseNotesLink>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Browser
+- Downloads, History and Bookmarks buttons sit in the toolbar.
+- The page menu is shorter, with the rest one click away.
+- Browser settings are regrouped, and every row is still searchable.
+- Drag a page into another pane, or to the edge of one to split it. Move to Pane in the page menu does the same without dragging.
+- New Tab is in the tab menu.
+
+## Phone
+- Claude Code and Codex tabs show how full their context is on the phone.
+- The phone can rename, duplicate and restart a tab, and open a file on this Mac.
+- This needs Faber 1.3.1 on the phone. An older phone and an older Mac keep working with each other.
+
+## Fixes
+- A terminal on the phone scrolls again, and taps and long presses are read more reliably.
+- Page moves between panes keep each pane's layout.
+]]></description>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.1/Faber-1.3.1.zip" length="81097268" type="application/octet-stream" sparkle:edSignature="euztLD+7i5Pu94Yd8vaIy870/+3TNd+yUqz/lm5+M8M6W98As/iveN/NA5Q7cdVJUleUO5H95w+HdRxEhp/KCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.1/Faber6-5.delta" sparkle:deltaFrom="5" length="11349610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="efyRyzhqBB7lSVspzlW9VxmMYtPkp+he94zPfN73ke4qW/VDslDUdDsRh8vmbbGFcCM/WDBTeBksHyOfCQeuDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.3.0</title>
             <pubDate>Mon, 07 Dec 2026 08:51:49 -0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.3.0</sparkle:fullReleaseNotesLink>
@@ -79,7 +108,7 @@
 - Tracker blocking paused on a private page lasts for that tab only.
 - Pages restored after a relaunch keep their cookies, including after a forced quit.
 ]]></description>
-            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.0/Faber-1.3.0.zip" length="80813781" type="application/octet-stream" sparkle:edSignature="M7LkF+uHjV5hCy53wxEgktT+RgBUYCeOoLKV6ZbzXFDYqUiGqInotDebpu+ux14Ze0ZL0o6vkB7bZAamI3vXAQ=="/>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.1/Faber-1.3.0.zip" length="80813781" type="application/octet-stream" sparkle:edSignature="M7LkF+uHjV5hCy53wxEgktT+RgBUYCeOoLKV6ZbzXFDYqUiGqInotDebpu+ux14Ze0ZL0o6vkB7bZAamI3vXAQ=="/>
         </item>
         <item>
             <title>1.2.1</title>
@@ -97,39 +126,6 @@
 - Update checks that fail are now logged instead of failing silently.
 ]]></description>
             <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.2.1/Faber-1.2.1.zip" length="78728168" type="application/octet-stream" sparkle:edSignature="0vUPbqZ2wiht0ix+QO27SA0HZbTKXg7yxhFimkhKXnhMpOx1XTYS9/GYGyTet62a3LeUu8w3xMYZUz+j8JwdBg=="/>
-        </item>
-        <item>
-            <title>1.2.0</title>
-            <pubDate>Sat, 05 Dec 2026 21:19:37 -0800</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.2.0</sparkle:fullReleaseNotesLink>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Schedules and sharing
-- Create, edit and delete schedules from your phone, with run now, pause and resume.
-- Share any file from your phone or your Mac through the share sheet (AirDrop, Messages, Files).
-
-## More control
-- Watch your Mac's browser pages from the phone and take one over.
-- Pick from the full slash command list for every agent, on the phone and above the terminal composer.
-- Terminal keys on the phone fit any size, and paste works.
-- Hide the keyboard from any message box.
-
-## Easier connecting
-- Pairing is clearer, and a Tailscale guide walks you through connecting from anywhere.
-- Your Mac shows your phone's name and device type.
-- The phone lists Macs as Connected and Available.
-
-## Better everywhere
-- Quick Commands live in the workspace menu on the phone.
-- Native toggles on the phone.
-- Settings on the Mac has icons and clear sections.
-- Fit to View and Restore Previous Layout for your panes on the Mac.
-- Lighter on battery, on the Mac and the phone.
-- Works with older and newer Macs and iPhone apps.
-]]></description>
-            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.2.0/Faber-1.2.0.zip" length="78711077" type="application/octet-stream" sparkle:edSignature="jUNOV1U6cBaVNkBm6M+7AX2fwz/5JK/6xR6fLon2HtjZV9+SsZTr5oYyXqXb9bM/jETJ+RRbDGL1Y1ttFQFSDQ=="/>
         </item>
     </channel>
 </rss>

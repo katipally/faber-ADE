@@ -3,6 +3,45 @@
     <channel>
         <title>Faber</title>
         <item>
+            <title>1.3.3</title>
+            <pubDate>Mon, 07 Dec 2026 16:57:49 -0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.3.3</sparkle:fullReleaseNotesLink>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Command palette
+- ⌘K is now a power palette: open any setting by its deep link, run every command with its shortcut shown, and use context actions for the current tab or worktree.
+- Prefixes narrow the search, and inline prompts take your input right in the palette.
+
+## Look
+- Sharper app and site icons.
+- One consistent hover, pressed and selected style on every row.
+- Text on glass is readable.
+- Issues and Commit use native panels.
+
+## Accounts
+- Claude Code with a custom config folder, such as a work account, now gets Chat mode and keeps its account.
+
+## iPhone
+- Quick commands run on the Mac, in a new terminal of the worktree.
+- Remove a workspace from the phone.
+- Drag to reorder worktrees.
+- Filter history by agent, and open any chat from history, even if its workspace is not open on the Mac.
+
+## Updates
+- Once enabled, new releases can reach the Mac by push. The hourly check stays as a fallback.
+
+## Fixes
+- The command palette no longer shows an empty section header.
+- Publish Branch is labelled the same everywhere.
+]]></description>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.3/Faber-1.3.3.zip" length="81509592" type="application/octet-stream" sparkle:edSignature="gZYBypgqUFpuJgAlhaj/jrY7b1sP8f8tbAqpHpGiwaMceJFNPS3vRZOels98es551Y4zI9A2zj9n8iD7LRVMDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.3/Faber8-7.delta" sparkle:deltaFrom="7" length="12440022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S2pSJPVerkQ8rGNasUxOWDeiPXOB4qFpoNMuNUk++BIra3/Ex7F2KT09EjW7ciD9Ec/gmxAOJYFAoZaFSH/dAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.3.2</title>
             <pubDate>Mon, 07 Dec 2026 15:30:34 -0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.3.2</sparkle:fullReleaseNotesLink>
@@ -71,85 +110,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.1/Faber6-5.delta" sparkle:deltaFrom="5" length="11349610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="efyRyzhqBB7lSVspzlW9VxmMYtPkp+he94zPfN73ke4qW/VDslDUdDsRh8vmbbGFcCM/WDBTeBksHyOfCQeuDA=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.3.0</title>
-            <pubDate>Mon, 07 Dec 2026 08:51:49 -0800</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.3.0</sparkle:fullReleaseNotesLink>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## The new look
-- One slim toolbar with a site info button. The page sits on a rounded card, and the card takes on the page's color.
-- Find, downloads, links and other panels float over the page and follow their buttons.
-- The site info card shows the connection, permissions, hidden elements and translation for the site.
-- The address of a link shows at the foot of the page while you point at it.
-
-## Browser
-- Logins stay signed in after you quit and reopen Faber, and a restored page shows its address once it arrives.
-- Address bar: type a keyword and a query (`gh faber`) to search one site. Faber finds a site's own search and offers it, off until you turn it on. Add a custom search engine, and use Paste and Go.
-- Address bar suggestions find a place even with a typo.
-- Reader gets a look picker. Dark pages turns sites that have no dark theme dark.
-- Copy Clean Link strips tracking parameters and leaves signed addresses alone.
-- Bookmark folders in the bookmarks popover, the favorites bar and the bookmark button. Export bookmarks to a file other browsers can import.
-- Translate a page on your Mac. It runs on your Mac with Apple's languages, so nothing leaves it. macOS asks to download a language the first time you need one, and Show Original puts the page back exactly.
-- A page that fails because the network is down waits and reloads when it is back. Wi-Fi that wants a sign-in opens its sign-in page for you.
-- Middle-click and move the mouse to scroll. Email links can open in Gmail, Outlook, Fastmail, Proton Mail or iCloud Mail.
-- Idle pages sleep when you choose, and you can keep one awake or sleep it now.
-- Developer basics: hard reload, and a local server that is not up yet is retried for about two minutes.
-
-## Blocking, privacy and sign-in
-- A much larger built-in ad and tracker list. It is bundled, so nothing is downloaded.
-- Add your own filter rules or lists in uBlock and Adblock Plus syntax. Pause blocking per site.
-- User scripts and per-site styles.
-- Use an HTTP or SOCKS5 proxy for pages. Faber says when it is the proxy that failed or wants a sign-in.
-- Saved logins show under a sign-in field when you click it. Nothing is filled until you pick one, and you can require Touch ID.
-- Autofill for addresses, contacts and cards. Use your own card in Contacts if you turn it on. Cards and addresses stay in this Mac's keychain, a card's security code is never kept, and every card fill asks for Touch ID.
-- Site permissions are listed in one place. Reset one site or all of them.
-
-## Agents
-- Agents browse in your signed-in browser by default, so there is nothing to grant. Pages they open share your logins and cookies.
-- Saved passwords and secret fields are never shown to agents. Secrets are hidden in what they read and painted black in their screenshots, and secret parameters are scrubbed from the addresses they see.
-- Always allow is kept per agent and its signed program. It lapses after 30 days, or 7 days unused. Settings lists remembered agents with a revoke button.
-- Allow once covers a whole batch of steps on that site.
-- Agents can read an outline of a page, find things, and target elements by their words.
-- Agents cannot press copy, cut or paste keys in a page.
-- Private pages stay hidden from agents that did not open them.
-
-## Phone
-- Touch drives terminals and agents. Tap menu rows, links, paths and buttons in a terminal like a mouse.
-- Allow and Deny, and choices, work right inside a live session.
-- A Claude mode chip shows the current mode and changes it with a tap. The font fits the agent's screen on its own.
-- Your Mac's file, Markdown and diff tabs show on the phone and stay live.
-- Mirroring is faster, and typing is delivered in order.
-- This needs Faber 1.3 on the Mac. A phone on an older app, and a Mac on an older version, keep working with each other.
-- Terminals you started before updating need a restart on the Mac before the phone can tap them. Use Restart Terminals to Apply Update.
-
-## Links and window
-- Links in chat code and bare domains in chat and terminal open like any link.
-- The desktop shows through behind pinned sidebars.
-- The link popover fits narrow windows and shortens long addresses.
-
-## Settings
-- Browser settings are grouped into sections, and every row is searchable.
-- Your browser settings travel with iCloud sync when you turn it on. The proxy, site zoom, hidden elements, found keywords, logins, addresses and cards stay on their Mac.
-- Faber Control calls are logged with the method, the result and the time. Never what was on the page.
-- Agent selectors changed: a bare number selects by position only. To pick by id, write `id:` and the start of the id.
-
-## Fixes
-- A long dialog title wraps instead of being cut off.
-- The bookmarks popover fits its rows.
-- A missing site name shows the ordinary error at once when you are online.
-- Floating panels close when a sheet opens, and Escape works with Caps Lock on.
-- Find stays over the page and highlights in every mode.
-- The reader shows an article's title and byline once.
-- Custom agents in settings.json load at launch.
-- A web app's saved Keep Tab Awake holds when its page reloads.
-- Tracker blocking paused on a private page lasts for that tab only.
-- Pages restored after a relaunch keep their cookies, including after a forced quit.
-]]></description>
-            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.0/Faber-1.3.0.zip" length="80813781" type="application/octet-stream" sparkle:edSignature="M7LkF+uHjV5hCy53wxEgktT+RgBUYCeOoLKV6ZbzXFDYqUiGqInotDebpu+ux14Ze0ZL0o6vkB7bZAamI3vXAQ=="/>
         </item>
     </channel>
 </rss>

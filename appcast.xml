@@ -3,6 +3,86 @@
     <channel>
         <title>Faber</title>
         <item>
+            <title>1.4.0</title>
+            <pubDate>Wed, 09 Dec 2026 00:23:58 -0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.4.0</sparkle:fullReleaseNotesLink>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Canvas and panes
+- A workspace with several folders shares one canvas. Each tab knows its folder, and clicking a pane switches to its worktree.
+- A sleeping worktree shows an Asleep card with a Wake button.
+- New tabs open at 40% of the window and browsers at 50%. Panes keep the width you give them, so Fit to View is gone.
+- The pill in each gap resizes both neighbours. Double-click it to make them equal.
+- The left and right borders of the selected pane resize only that pane.
+- Drag past the window edge and the strip scrolls and keeps growing. Resizing from the left keeps the right edge still.
+- Arrange is rebuilt. One pane gets ⅓, ½, ⅔ or Full. Several panes get side-by-side presets first, which keep the panes separate, then Grid, Focus and Stacked, which combine them. Make Same Size evens them out, and what cannot work is greyed out.
+- Full screen on a pane is real macOS full screen with Faber's own chrome hidden. When the menu bar drops, an Exit Full Screen button shows in the titlebar row. ⌥⌘↩ toggles it, and Esc leaves it outside terminals.
+
+## Interface size
+- Settings, Appearance, Interface size runs from Small to Largest. It scales text, icons, spacing and panels.
+- ⌘= ⌘- ⌘0 change it, unless a browser page has focus. Then they zoom the page.
+
+## Sidebar and Overview
+- A sidebar slides in from the window edge after 500 ms, and never while you are resizing. The slide follows Reduce Motion.
+- Workspace icons no longer sit in a box.
+- Overview shows browser panes with their icon and a page count. Private panes are masked. Click one to open it live in the dock.
+- Drag the header, or choose Swap Sides, to swap the dashboard and the agent view.
+
+## Browser
+- Tabs live in the pane header, even with one tab. They show the site's real icon, a close button on hover, and scroll sideways. Or use a side list you can resize.
+- ⌘-click opens a link in a background tab. ⇧⌘-click opens it in front.
+- A target=_blank link opens a tab in the same pane. Popups open only for sign-ins.
+- New right-click menus for pages and tabs: search, private tab, Go to address, Open Link in Peek, copy as link, Faber link, iPhone link, Markdown or clean link, and share.
+- Tab groups, multi-select, pin folders and tidier titles.
+- Peek a link without leaving the page: ⇧-click or force click.
+- Reopen Closed Tab (⇧⌘T) and Recently Closed. Idle tabs can close on their own if you turn it on.
+- Downloads use the system Save dialog when you ask where to save.
+- Site icons are sharper.
+- The Picture in Picture button is gone from the toolbar. Pop Out Video is still in the menus.
+
+## Files
+- Every file type opens.
+- A large-text viewer handles a file of any size, with find and go to line.
+- A hex view shows the raw bytes of files no viewer can open.
+- Open in Default App, Quick Look, Reveal in Finder and Open With are on every file.
+- SVG and SVGZ files show as images.
+
+## Links
+- Links work everywhere: terminals, chat, the editor, logs, tables, SQLite, diffs, notebooks, PDFs and Markdown. In web pages, ⌘-hover shows them.
+- File paths with line numbers, URLs, #PRs and commits all open.
+- App links such as slack://, vscode:// and figma:// open the app. Risky ones ask first.
+- faber:// links open a file, a worktree, a tab or a web page. Copy Faber Link and Copy iPhone Link are in the menus.
+- GitHub and GitLab file links offer Open in Faber, which opens the matching file in your local checkout at that line. It is in the browser's right-click menu, the link popover and chat link cards.
+
+## Faber as your IDE
+- Open a file from Finder, Open With, the Dock or the `faber` command, and Faber makes a workspace for its repository or folder.
+- Finder has an Open in Faber service.
+- Settings has a button to make Faber the default app for code, text, Markdown and JSON files.
+
+## Agents
+- One notification per real event, across the banner, the toast, the sound and your phone. It clears when you answer, and it does not ping again after a relaunch.
+- Better tracking: a missed Stop hook, panes scrolled back, Gemini and Copilot menus, wrapped prompts, and Antigravity.
+- In agent mode, a subagent's questions show in the main chat. Subagents open in their own column.
+- Official logos for every agent.
+- Chat says Claude, and the New Chat text is shorter.
+
+## Prevent sleep
+- Background agents count as work.
+- Keep screen on is optional.
+- Keep awake with the lid closed is a toggle. It reports its status honestly and sets up the power helper.
+
+## Fixes
+- The PDF viewer no longer crashes.
+- Fixed several layout and animation loops behind console warnings.
+- Browser pages attach more reliably.
+- Floating panels keep their size while the window resizes.
+- Faster: link scanning is cached, the mouse does no work as it moves, caches have limits, and heavy work runs off the main thread.
+]]></description>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.4.0/Faber-1.4.0.zip" length="83364892" type="application/octet-stream" sparkle:edSignature="L6mtrGAMUFUcqwlunzd2pMKOgzDMCAa5qfTXLJ/z0fajyv2lK2mwG3OCzPBMv1/MfeMwLKF1Fxdz3bqZCks5BQ=="/>
+        </item>
+        <item>
             <title>1.3.3</title>
             <pubDate>Mon, 07 Dec 2026 16:57:49 -0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.3.3</sparkle:fullReleaseNotesLink>
@@ -80,35 +160,6 @@
             <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.2/Faber-1.3.2.zip" length="81170143" type="application/octet-stream" sparkle:edSignature="nFfLVIcXGwca8MmQQIW6HzqxFV4j3CUk3j60npdBznBKiIPgy+O7bGI1AnUil/u2gRtjEW+Hs0zMVqXAYm7ACA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.2/Faber7-6.delta" sparkle:deltaFrom="6" length="10559198" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yH3pt44XYF97RKDJMWE4TP8lYFl+Ncd1pK37rou/cl2/TIV3HzwYLenkWkAK9wPRtGl72rKdGE+kMCZdvhLFAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.3.1</title>
-            <pubDate>Mon, 07 Dec 2026 12:10:07 -0800</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.3.1</sparkle:fullReleaseNotesLink>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Browser
-- Downloads, History and Bookmarks buttons sit in the toolbar.
-- The page menu is shorter, with the rest one click away.
-- Browser settings are regrouped, and every row is still searchable.
-- Drag a page into another pane, or to the edge of one to split it. Move to Pane in the page menu does the same without dragging.
-- New Tab is in the tab menu.
-
-## Phone
-- Claude Code and Codex tabs show how full their context is on the phone.
-- The phone can rename, duplicate and restart a tab, and open a file on this Mac.
-- This needs Faber 1.3.1 on the phone. An older phone and an older Mac keep working with each other.
-
-## Fixes
-- A terminal on the phone scrolls again, and taps and long presses are read more reliably.
-- Page moves between panes keep each pane's layout.
-]]></description>
-            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.1/Faber-1.3.1.zip" length="81097268" type="application/octet-stream" sparkle:edSignature="euztLD+7i5Pu94Yd8vaIy870/+3TNd+yUqz/lm5+M8M6W98As/iveN/NA5Q7cdVJUleUO5H95w+HdRxEhp/KCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.3.1/Faber6-5.delta" sparkle:deltaFrom="5" length="11349610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="efyRyzhqBB7lSVspzlW9VxmMYtPkp+he94zPfN73ke4qW/VDslDUdDsRh8vmbbGFcCM/WDBTeBksHyOfCQeuDA=="/>
             </sparkle:deltas>
         </item>
     </channel>

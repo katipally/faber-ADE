@@ -3,6 +3,31 @@
     <channel>
         <title>Faber</title>
         <item>
+            <title>1.7.0</title>
+            <pubDate>Sun, 20 Dec 2026 12:56:55 -0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.7.0</sparkle:fullReleaseNotesLink>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Agents
+- Agents no longer steal focus when they run Faber commands.
+- Threads are redesigned, and Chat is now Thread. Claude, Codex, OpenCode, Pi and ACP agents have full parity: approvals per agent, plan choices, a todo dock, subagents in their own pane and a background task roster.
+- Gemini CLI support is removed.
+
+## iPhone and iPad
+- Reading mode: read an agent's chat on your phone, with transcripts from CLI agents. Needs Faber Companion 1.5.0.
+- Thread features work on the phone too. Older phones keep working.
+
+## Browser
+- The start page search field autocompletes.
+
+## Usage
+- Usage history now covers Copilot, Grok, Droid, Kimi, Cursor, Kiro, Devin and Antigravity.
+]]></description>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.7.0/Faber-1.7.0.zip" length="87771140" type="application/octet-stream" sparkle:edSignature="awQLWub9s/aR/Gh+ppkOD/jsWbEQD4Y/RWbjypUTfjK037mi5Mi7mM5NGgQxhBJI7ykGkDddtUGxV0w0hOzwCA=="/>
+        </item>
+        <item>
             <title>1.6.0</title>
             <pubDate>Tue, 15 Dec 2026 13:53:35 -0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.6.0</sparkle:fullReleaseNotesLink>
@@ -101,89 +126,6 @@
 - The computer use skill is now `faber-computer`. This clears the "Not loaded: custom /computer-use" warning in Claude Code. Faber-owned installs move over on their own.
 ]]></description>
             <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.5.1/Faber-1.5.1.zip" length="84042990" type="application/octet-stream" sparkle:edSignature="vhr3ZczYm0ny5XOv9HvdaYkrtT3F3LVdIjI74WtwUKr4RRATKiD0JNd6ChXeAFSRSqQLGKdsrVjoWzkSgAg/AQ=="/>
-        </item>
-        <item>
-            <title>1.5.0</title>
-            <pubDate>Mon, 14 Dec 2026 00:50:27 -0800</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.5.0</sparkle:fullReleaseNotesLink>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## New tab menu
-- Customize it in Settings, Agents: reorder or hide its rows, and set each agent's presets and access levels.
-- Tab kinds show as tiles and agents as chips.
-
-## Quick Wheel
-- The wheel starts empty. Each slot can run any Faber command, picked from a searchable list with its icon.
-- The slot editor is slimmer, and the wheel stays closed until a slot has an action.
-
-## Files
-- Create and rename right in the tree. Trash a file and Undo brings it back.
-- Select several files, drag and drop them between folders, and type to jump to one.
-- Quick Look, Open With and Open in Terminal are on every file and folder.
-- Collapse All folders in one click.
-- Reveal in Files shows the open file in the tree, or turn on auto-reveal to follow it. In a workspace with several folders it opens the right folder's section.
-- The filter highlights matches and finds folders too.
-- Switches show or hide hidden and ignored files.
-- Open folders, the filter, scroll position and the Changes view are kept for each worktree.
-
-## Worktrees and workspaces
-- A merged workspace gives each linked worktree its own strip. Folders that share a root still share one canvas.
-- Worktree cards show the folder name with the branch dimmed beside it.
-- The header names the open worktree with its icon, workspace and branch.
-- Switching worktrees slides across the whole window, and each strip returns to where you left it.
-- Each worktree keeps its own accent color, shown on its sidebar card.
-- A worktree you create from the open workspace opens by itself.
-- The New worktree sheet says exactly what blocks it.
-
-## Sidebar and Overview
-- Worktrees lead the sidebar. The page links sit in a grid at the foot, with Overview first.
-- The activity panel in Overview collapses.
-
-## Keys
-- ⌥⌘1 to ⌥⌘9 jump to a column. ⌥⌘9 goes to the last one.
-- ⌃⌘1 to ⌃⌘9 jump to a worktree, and ⌃⌘[ and ⌃⌘] go to the previous and next one.
-- ⌥⌘W closes every other pane.
-- New default chords: ⌃⌘I inspector, ⌥⌘I web inspector, ⌃⌘K clear screen, ⌥⌘P pull requests, ⌥⌘U issues and ⇧⌘E files.
-- Rarely used commands no longer have a default chord. You can still set your own, and the palette finds them.
-- More system chords are reserved, and terminals no longer take the keys Faber uses.
-- Help, Keyboard Shortcuts opens the full list in Settings.
-
-## Dialogs
-- Dialogs focus a field when they open, answer Return and close on Esc.
-- Key hints look the same everywhere.
-- A note under the button says why a primary action is off.
-
-## Links
-- A link that wraps over several lines opens as one link in terminals, text, previews and toasts. The underline and hover follow the whole link.
-- ⌘C on a wrapped link in a terminal copies it joined.
-
-## Strip
-- Browser columns swipe and scroll even when they are not focused.
-- A new column of any kind opens at 75% of the strip.
-- A pane header takes its folder's tint only in a merged workspace. The folder chip is gone, and the folder shows in the pane's help and accessibility text.
-
-## Computer use
-- Clearer help when a permission is missing, and a message when the group is off.
-
-## iPhone
-- Opening a Mac link to a browser page or file tab now opens it on the phone.
-
-## Removed
-- The bar under CLI agent tabs, its toggle command and its setting. Sends from the quick composer and the phone still go one at a time.
-
-## Fixes
-- Dragging files no longer crashes.
-- Quick Look gives the key window back when it closes.
-- Case-only renames work, and unsaved edits follow a file that is renamed or moved.
-- The filter keeps the best matches.
-- Esc and number keys in dialogs respect whatever is blocking them.
-- The Quick Wheel no longer aims at nothing, and a branch label is never empty.
-- Fewer repeated updates on every frame, and link checks are cheaper.
-- The extension store and user agent preset report Chrome 160.
-]]></description>
-            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.5.0/Faber-1.5.0.zip" length="83893865" type="application/octet-stream" sparkle:edSignature="W+2A91y7/taFpPYa2QDQ0/BfEXkQE2BytIeKoV36bfdZXAJinfI91rrUQIXhITm1PxHowCSKPTulr/yanNtjAw=="/>
         </item>
     </channel>
 </rss>

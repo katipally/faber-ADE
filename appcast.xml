@@ -3,6 +3,20 @@
     <channel>
         <title>Faber</title>
         <item>
+            <title>1.7.2</title>
+            <pubDate>Sun, 20 Dec 2026 17:11:25 -0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.7.2</sparkle:fullReleaseNotesLink>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Updates
+- Faber now notices a new release within minutes while it's open, and shows the update sheet when you're at your Mac.
+- Settings, Advanced, Updates shows whether release notices are working.
+]]></description>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.7.2/Faber-1.7.2.zip" length="92497552" type="application/octet-stream" sparkle:edSignature="hxNnblYjGejM6S5Np0s+57MAWRAGQ/WiposRGH5mQpie9zTbTi+Zn0zuYri9XXAgBjNtAWb/1uJCWfzKt4mBDQ=="/>
+        </item>
+        <item>
             <title>1.7.1</title>
             <pubDate>Sun, 20 Dec 2026 16:14:39 -0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.7.1</sparkle:fullReleaseNotesLink>
@@ -57,50 +71,6 @@
 - Usage history now covers Copilot, Grok, Droid, Kimi, Cursor, Kiro, Devin and Antigravity.
 ]]></description>
             <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.7.0/Faber-1.7.0.zip" length="87771140" type="application/octet-stream" sparkle:edSignature="awQLWub9s/aR/Gh+ppkOD/jsWbEQD4Y/RWbjypUTfjK037mi5Mi7mM5NGgQxhBJI7ykGkDddtUGxV0w0hOzwCA=="/>
-        </item>
-        <item>
-            <title>1.6.0</title>
-            <pubDate>Tue, 15 Dec 2026 13:53:35 -0800</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.6.0</sparkle:fullReleaseNotesLink>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Browser agents
-- Agents get new browser verbs: cookies, storage, pdf, route, har and wait-for.
-- Route blocks, mocks or delays a page's requests. Wait-for can wait on a page function, the console or the network.
-- Agent PDFs mask secret fields (passwords, one-time codes, cards). If masking fails, the PDF is not saved.
-- The network view and HAR files now include WebSocket, event stream and beacon traffic, with secrets redacted.
-- Cookie changes, storage writes, route rules and saves outside the worktree ask first. Always allow for an agent is remembered, so it does not ask again.
-- Downloads you start ask where to save each file. This is on by default.
-- Agents download without a prompt, into the downloads folder under a free name.
-- Crash recovery restores your tabs.
-- HTTPS fallback, padlock and popup fixes. Third-party cookies are on.
-
-## Welcome
-- A compact six-step welcome, with a Permissions step for Notifications, Accessibility, Screen Recording and Full Disk Access. Each is optional.
-- Show Me Around is a spotlight tour of the sidebar, columns and composer. It is offered at the end of the welcome and lives in the Help menu.
-- A Mac that finished an older welcome is not asked again.
-
-## Columns
-- Focusing a column that is partly off screen snaps it to the nearest edge.
-- A column that is fully visible does not move. New columns still center.
-
-## Terminals
-- CLI agents such as Claude Code and Codex no longer leave ghost frames after a window resize, full screen, a column drag or browser full-area.
-- Refresh Terminal redraws a terminal at its pane's size. Use the pane header button, the column menu, the Pane menu, ⌃⌘R, or `faber terminal refresh`.
-- Resize, replay and full screen handling are hardened. A replay never cuts an escape sequence.
-
-## Privacy
-- The privacy policy now covers agent access to browser cookies, storage, network routes, PDF and HAR export, and the macOS permissions the new welcome asks for. Nothing new is sent to the developer.
-
-## Under the hood
-- Dev builds use their own `~/.faber-dev` home and quit with an explanation if pointed at the running release home.
-]]></description>
-            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.6.0/Faber-1.6.0.zip" length="84606129" type="application/octet-stream" sparkle:edSignature="kzL1sRmLPcN9U3OQkB4Z9vJdaS7xxJ5rVkv2HjY/wLLYwb3LRw5YCui6LtbpIoTLs1wTmClbNNsIr2w262+cDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.6.0/Faber12-11.delta" sparkle:deltaFrom="11" length="13905742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GnoTbsORC3RZf8SJKQSq3RF69BCAAHycH2CHoqXKnP+PFSozMId6SrET9K75sPQEjkhnT1UWx2a39nqV/NU4AQ=="/>
-            </sparkle:deltas>
         </item>
     </channel>
 </rss>

@@ -3,6 +3,37 @@
     <channel>
         <title>Faber</title>
         <item>
+            <title>1.7.1</title>
+            <pubDate>Sun, 20 Dec 2026 16:14:39 -0800</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.7.1</sparkle:fullReleaseNotesLink>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Threads
+- Streaming a reply is smoother, with no flicker or jumping.
+- A finished turn folds its work into a Worked line. Open it to see the thinking and tool calls.
+- Folds open and close smoothly, and the rows below move with them.
+- Code blocks are plain, with a copy button when you hover.
+- The composer options are centered.
+
+## Reading mode
+- Reading mode is in the column menu, as a floating panel you can resize. It works for terminal tabs running an agent too.
+- Typing in the panel goes to the terminal.
+
+## Agents
+- Agents keep "Always allow" after Faber relaunches.
+
+## Terminal
+- Links that wrap across terminal rows open as one link.
+
+## iPhone and iPad
+- Answer a CLI agent's questions on the phone, then send. Needs Faber Companion 1.5.0.
+- Reading mode is a floating, resizable panel.
+]]></description>
+            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.7.1/Faber-1.7.1.zip" length="92467730" type="application/octet-stream" sparkle:edSignature="cxVTAVQMVZmKrwuLuprqcJTnyE9o155VwrJlOoJOvS7v8pwpwZF9xWAbAdVNgOuLSAwodeBDUQ+9dSQdqUooCQ=="/>
+        </item>
+        <item>
             <title>1.7.0</title>
             <pubDate>Sun, 20 Dec 2026 12:56:55 -0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.7.0</sparkle:fullReleaseNotesLink>
@@ -70,62 +101,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.6.0/Faber12-11.delta" sparkle:deltaFrom="11" length="13905742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GnoTbsORC3RZf8SJKQSq3RF69BCAAHycH2CHoqXKnP+PFSozMId6SrET9K75sPQEjkhnT1UWx2a39nqV/NU4AQ=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Mon, 14 Dec 2026 14:51:52 -0800</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/katipally/faber-ADE/releases/tag/mac-v1.5.1</sparkle:fullReleaseNotesLink>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Terminal
-- A terminal resizes correctly after full screen, reattach or reveal. Its shell grid follows too.
-- A path a program wrapped short of the terminal edge opens as one link. This covers wrapped `[file]` paths.
-
-## Sidebar and Overview
-- The footer icons sit in one straight column each, with Overview on the left and centred above the grid.
-- The Overview cell shows a still dot while agents work, not a spinner that never rests.
-- The profile label measures on its menu, and the shared label width is capped.
-- Overview comes first in every menu, the Go group and the palette. History sits beside it.
-- Toggle Activity Panel is now a command. The Activity panel scrolls to the focused item.
-
-## Worktrees
-- Worktrees carry the same names as in the sidebar everywhere.
-- Removing a worktree now says Archive and Restore.
-
-## Files
-- New File and New Markdown start inline in the Files tree when it is showing.
-- Undo and redo of a big batch no longer freeze the window.
-- Drop files on a terminal, agent or chat pane to attach them as paths.
-- The Files eye menu has a keyboard focus ring.
-
-## Keys
-- Shortcut hints are built from your keymap, so a rebound key shows as set.
-- Open File is a command you can rebind.
-- Close Other Panes moved from ⌥⌘W to ⌃⌥⌘W. ⌥⌘W no longer closes other panes.
-- Focus Pane, New File and New Markdown have clearer titles.
-- Full Screen Pane flips to Exit Full Screen while a pane is full screen.
-- The Activity panel and the Files eye menu can be reached from the keyboard.
-
-## Full screen
-- The full screen pill exits wherever you click it, lingers after the pointer leaves, and ignores clicks while it fades.
-- VoiceOver reads the pane's name on the pill.
-
-## Profiles
-- Delete works again. A profile that cannot be deleted says why, and its terminal host ends before its folder goes.
-- A new profile asks what to share or copy from the current one.
-- Deleting a profile warns when other profiles share its logins.
-
-## New tab menu
-- The menu sizes to its labels. Long agent names scroll instead of being cut.
-
-## Computer use and Faber Control
-- Accessibility is detected by a real Accessibility call, and the help names the macOS 27 pane.
-- Every Faber Control tool group starts on, computer included.
-- The computer use skill is now `faber-computer`. This clears the "Not loaded: custom /computer-use" warning in Claude Code. Faber-owned installs move over on their own.
-]]></description>
-            <enclosure url="https://github.com/katipally/faber-ADE/releases/download/mac-v1.5.1/Faber-1.5.1.zip" length="84042990" type="application/octet-stream" sparkle:edSignature="vhr3ZczYm0ny5XOv9HvdaYkrtT3F3LVdIjI74WtwUKr4RRATKiD0JNd6ChXeAFSRSqQLGKdsrVjoWzkSgAg/AQ=="/>
         </item>
     </channel>
 </rss>
